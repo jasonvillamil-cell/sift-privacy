@@ -1,16 +1,16 @@
-# Sift privacy policy
+# Libera privacy policy
 
-_Effective 7 December 2026_
+_Effective 8 December 2026_
 
-Sift is a photo and video cleaner for Android. It finds duplicate, similar, blurry and
+Libera is a photo and video cleaner for Android. It finds duplicate, similar, blurry and
 screenshot photos and helps you move the ones you don't want to Android's trash.
 
-**In short: everything Sift does happens on your phone. Sift has no internet access, has no
+**In short: everything Libera does happens on your phone. Libera has no internet access, has no
 account, and sends nothing to us or to anyone else.**
 
-## What Sift reads
+## What Libera reads
 
-With your permission, Sift reads the photos and videos on your phone (or only the ones you select,
+With your permission, Libera reads the photos and videos on your phone (or only the ones you select,
 if you choose limited access). It needs this to compare them and find duplicates, similar shots,
 blurry photos, screenshots and large videos.
 
@@ -23,53 +23,53 @@ From each photo or video it reads:
 - whether a photo also holds a short motion clip (a motion photo), read from the file's own data, and
   which photo and short video belong together as an iPhone Live Photo, from their names and folder;
 - for screenshots only, the text on screen, read by a text-recognition model that is built into the
-  app and runs on your phone. Sift uses it to recognise receipts and payment confirmations so they are
+  app and runs on your phone. Libera uses it to recognise receipts and payment confirmations so they are
   never suggested for deletion.
 
-Sift does not read your location, contacts, accounts or any other data, and it does not read the
+Libera does not read your location, contacts, accounts or any other data, and it does not read the
 location stored in photos.
 
 ## Where it is kept
 
 The results above, and your choices (which photos to keep, which you moved to the trash), are saved
-in Sift's private storage on your phone. Other apps can't read it.
+in Libera's private storage on your phone. Other apps can't read it.
 
 - It is **excluded from backups** and from phone-to-phone transfer, so it never leaves the phone that
   way either.
-- **Uninstalling Sift deletes all of it.** You can also delete it at any time with **Erase everything
-  Sift knows** on Sift's "What Sift knows" screen, or in Android Settings → Apps → Sift → Storage →
+- **Uninstalling Libera deletes all of it.** You can also delete it at any time with **Erase everything
+  Libera knows** on Libera's "What Libera knows" screen, or in Android Settings → Apps → Libera → Storage →
   Clear storage.
 
-## What Sift sends
+## What Libera sends
 
-Nothing. Sift does not have Android's internet permission, so it cannot connect to the internet.
+Nothing. Libera does not have Android's internet permission, so it cannot connect to the internet.
 It contains no ads, analytics, crash reporting or tracking.
 
 Text recognition is provided by Google's ML Kit library. ML Kit includes code that would normally
-report anonymous usage statistics to Google; because Sift has no internet access, that code cannot
+report anonymous usage statistics to Google; because Libera has no internet access, that code cannot
 send anything.
 
 ## Purchases
 
-Sift's one-time unlock is sold through Google Play. Payment happens in the Google Play Store app, under
-Google's own privacy policy; Sift never sees your payment details. The Play Store app tells Sift, on
-your phone, only whether this Google account has bought the unlock, and Sift keeps that answer on the
-phone so it works offline. Sift sends nothing about your purchase anywhere.
+Libera's one-time unlock is sold through Google Play. Payment happens in the Google Play Store app, under
+Google's own privacy policy; Libera never sees your payment details. The Play Store app tells Libera, on
+your phone, only whether this Google account has bought the unlock, and Libera keeps that answer on the
+phone so it works offline. Libera sends nothing about your purchase anywhere.
 
 ## Deleting photos and videos
 
-Sift never deletes anything by itself. When you choose to clean up, Android shows its own
-confirmation, and confirmed items go to Android's trash, where you (or Sift's "Recently cleaned"
+Libera never deletes anything by itself. When you choose to clean up, Android shows its own
+confirmation, and confirmed items go to Android's trash, where you (or Libera's "Recently cleaned"
 screen) can restore them for about 30 days before Android removes them.
 
 ## Sharing
 
-Sift does not share any data with anyone. When you play a video, Sift opens it in your phone's own
+Libera does not share any data with anyone. When you play a video, Libera opens it in your phone's own
 video player app.
 
 ## Children
 
-Sift is not directed at children and does not knowingly handle any data about them beyond the photos
+Libera is not directed at children and does not knowingly handle any data about them beyond the photos
 on the phone it is installed on, which never leave that phone.
 
 ## Changes
