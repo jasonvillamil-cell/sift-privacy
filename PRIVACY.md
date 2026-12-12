@@ -59,7 +59,7 @@ phone so it works offline. Libera sends nothing about your purchase anywhere.
 ## Deleting photos and videos
 
 Libera never deletes anything by itself. When you choose to clean up, Android shows its own
-confirmation, and confirmed items go to Android's trash, where you (or Libera's "Recently cleaned"
+confirmation, and confirmed items go to Android's trash, where you (or Libera's "Recently deleted"
 screen) can restore them for about 30 days before Android removes them.
 
 ## Sharing
